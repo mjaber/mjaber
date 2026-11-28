@@ -24,7 +24,7 @@ contribution graph and the projects below show only a small part of it.
 
 #### Tools I reach for
 
-Rust · C# / .NET · JavaScript
+Rust · GO · C# / .NET · JavaScript
 
 #### Get in touch
 
